@@ -1,0 +1,81 @@
+:root {
+    font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serift;
+    background-color: #fcfbf9;
+    color: #2c2c2c;
+}
+
+.body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding-top: 10vh;
+    justify-content:center;
+    align-items: center;
+}
+
+.container{
+    max-width: 500px;
+    width: 100%;
+    justify-content:center;
+    align-items: center;
+    padding: 2rem;
+}
+
+h1{
+    font-weight: 300;
+    letter-spacing: -0.03em;
+    margin-bottom: 2rem;
+    color: #1a1a1a;
+    font-size: 2.25rem;
+}
+
+.search{
+    display: flex;
+    border-bottom: 1px solid black;
+    padding-bottom: 0.5rem;
+    margin-bottom: 2.5rem;
+}
+input{
+    flex:1;
+    border: none;
+    background: transparent;
+    font-size: 1.1rem;
+    color: #2c2c2c;
+    outline: none;
+    justify-content:center;
+    align-items: center;
+    font-width: 300;
+}
+input::placeholder{
+    color: #a09a90;
+}
+
+button{
+    background: none;
+    border:none;
+    font-size: 1rem;
+    color: #706a60;
+    letter-spacing: 0.05rem;
+    font-weight: 400;
+    transition: color 0.2s ease;
+}
+
+.result-card{
+  animation: fadeIn 0.4s ease-out;
+}
+
+.result-word{
+    font-size: 1.75rem;
+    font-weight: 400;
+    margin: 0 0 0.75rem 0;
+    color: #1a1a1a;
+    letter-spacing: -0.01rem;
+}
+.result-meaning{
+    font-size: 1.05rem;
+    color: #8c8578;
+    font-style: italic;
+    font-weight: 300;
+}
